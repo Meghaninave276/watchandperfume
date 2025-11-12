@@ -1,0 +1,71 @@
+.checkout-page {
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  color: #fcfbfb;
+}
+
+.checkout-container {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+  justify-content: space-between;
+}
+
+.checkout-form, .order-summary {
+  flex: 1;
+ background: linear-gradient(135deg, #07121e, #122b40); 
+  padding: 20px;
+  border-radius: 12px;
+box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(245, 243, 243) 0px 0px 0px 3px;
+}
+
+.checkout-form h2, .order-summary h2 {
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.checkout-form label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.checkout-form input, 
+.checkout-form textarea, 
+.checkout-form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.place-order-btn {
+  width: 100%;
+  padding: 12px;
+  background: #28a745;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.place-order-btn:hover {
+  background: #218838;
+}
+
+.order-summary table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.order-summary th, .order-summary td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.order-summary th {
+  background: #eee;
+}

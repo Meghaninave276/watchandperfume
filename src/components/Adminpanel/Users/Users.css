@@ -1,0 +1,200 @@
+/* 🌙 Base Layout */
+.users-container {
+  flex: 1;
+  padding: 40px;
+  margin-left: 250px;
+  background: linear-gradient(135deg, #07121e, #122b40);
+  min-height: 100vh;
+  color: #fff;
+  box-sizing: border-box;
+  transition: margin-left 0.3s ease;
+}
+
+/* Title */
+.users-container h1 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #f8f9fa;
+}
+
+/* ============================= */
+/* 🧾 TABLE VIEW (Default) */
+/* ============================= */
+.users-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+}
+
+.users-table th,
+.users-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: left;
+}
+
+.users-table th {
+  background: rgba(255, 255, 255, 0.1);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.users-table tr:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ============================= */
+/* 📦 CARD VIEW (Hidden by default) */
+/* ============================= */
+.users-cards {
+  display: none;
+  margin-top: 20px;
+}
+
+.user-card {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-4px);
+}
+
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.user-header h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.user-card p {
+  font-size: 0.9rem;
+  margin: 6px 0;
+  color: #ddd;
+}
+
+/* 🎨 Role Badge */
+.role-badge {
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 0.85rem;
+}
+
+.role-badge.user {
+  background-color: #17a2b8;
+  color: #fff;
+}
+
+/* 🧱 Buttons */
+.user-actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+.delete-btn:hover {
+  background-color: #b52a37;
+}
+
+/* ⏳ Loading and Empty States */
+.users-loading,
+.users-empty {
+  text-align: center;
+  font-size: 1.3rem;
+  padding: 80px 20px;
+  color: #aaa;
+  font-weight: 500;
+}
+
+/* ============================= */
+/* Responsive Breakpoints */
+/* ============================= */
+
+/* 💻 Tablets & below: adjust margins */
+@media (max-width: 991px) {
+  .users-container {
+    margin-left: 70px;
+    padding: 25px;
+  }
+}
+
+/* 📱 Mobile: switch to card layout */
+@media (max-width: 768px) {
+  .users-container {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  /* Hide table */
+  .users-table-wrapper {
+    display: none;
+  }
+
+  /* Show cards */
+  .users-cards {
+    display: block;
+  }
+
+  .user-card {
+    padding: 16px;
+  }
+
+  .user-header h3 {
+    font-size: 0.95rem;
+  }
+
+  .delete-btn {
+    font-size: 0.8rem;
+    padding: 7px 10px;
+  }
+}
+
+/* 📱 Small phones */
+@media (max-width: 480px) {
+  .users-container h1 {
+    font-size: 1.4rem;
+  }
+
+  .user-card {
+    padding: 14px;
+  }
+
+  .delete-btn {
+    font-size: 0.75rem;
+    padding: 6px 9px;
+  }
+}
